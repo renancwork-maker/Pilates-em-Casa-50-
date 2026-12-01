@@ -118,7 +118,7 @@ body{
         Conheça o programa de aulas de Pilates em casa para mulheres acima dos 50 anos, com exercícios guiados para praticar no seu ritmo.
     </p>
 
-    <a href="./pagina/" class="cta-button" id="continuar">
+    <a href="https://as365receitascheflu.lovable.app/" class="cta-button" id="continuar">
         CONHECER O PROGRAMA
     </a>
 
@@ -134,7 +134,7 @@ body{
     if (!button || !window.location.search) return;
     var url = new URL(button.getAttribute('href'), window.location.href);
     url.search = window.location.search;
-    button.setAttribute('href', url.pathname + url.search + url.hash);
+    button.setAttribute('href', url.href);
 })();
 </script>
 </body>
